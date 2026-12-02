@@ -35,7 +35,7 @@ jobs:
       - name: End-to-end X11 test
         run: NIRUX_TEST_LOG="$RUNNER_TEMP/xvfb-trace.log" sh tests/xvfb.sh target/release/nirux-thegame 99
       - name: Shell scripts
-        run: bash -n install.sh && bash -n uninstall.sh && sh -n tests/xvfb.sh
+        run: bash -n install.sh && bash -n uninstall.sh && bash -n tools/bundle.sh && sh -n tests/xvfb.sh
       - name: Keep the trace of a failed run
         if: failure()
         uses: actions/upload-artifact@v4

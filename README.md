@@ -165,6 +165,13 @@ time.
 
 ## Install
 
+NIRUX installs the prebuilt bundle from the GitHub release
+(`nirux-thegame-VERSION-x86_64-linux.tar.gz`, checked against the SHA-256 that
+NIRUX pins): no cargo and no build, a few seconds. To install a
+downloaded bundle yourself, unpack it and run
+`./install.sh --prebuilt .` in its folder. The steps below build from
+source.
+
 ```sh
 git clone https://github.com/nirucon/nirux-thegame
 cd nirux-thegame
